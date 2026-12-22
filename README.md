@@ -165,6 +165,7 @@ Check out the [SCOBot Integration Guide](https://github.com/cybercussion/axiom/b
 
 - 🌐 **[cybercussion.com/scobot](https://cybercussion.com/scobot)** – SCOBot articles, projects, and e-learning resources
 - 🧪 **[scobot.cybercussion.com](https://scobot.cybercussion.com)** – Test your content against real SCORM Runtime APIs
+- ⚙️ **[SCOBot Runtime](https://cybercussion.com/scobot/runtime?utm_source=github&utm_medium=readme&utm_campaign=readme)** – Building an LMS or platform? License the SCORM 1.2 and 2004 runtimes to play courses inside it
 
 ---
 
